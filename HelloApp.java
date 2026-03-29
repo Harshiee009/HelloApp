@@ -1,7 +1,12 @@
 public class HelloApp {
     public static void main(String[] args) {
-        // Get the name from command-line argument
-        String name = args[0];
-        System.out.println("Hello, " + name + "!");
+        String welcome;
+        if(args.length == 0){
+            welcome = "Hello, World!";
+        }else{
+            String names = String.join(", ", args);
+            welcome = "Hello, " + names + "!";
+        }
+        System.out.println(welcome);
     }
 }
